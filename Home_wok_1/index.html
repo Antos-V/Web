@@ -1,0 +1,92 @@
+<!Doctype html>
+<html lang="ua">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик покупок</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<div class="app-container">
+  
+  <div class="left-panel">
+    
+    <div class="add-item-row">
+      <input type="text" placeholder="Назва товару">
+      <button class="btn-add" data-tooltip="Додати новий товар у кошик">Додати</button>
+    </div>
+
+    <div class="item-list">
+      <div class="item-row">
+        <div class="item-name bought">Помідори</div>
+        <div class="controls">
+          <span class="qty" style="margin-right: auto; margin-left: auto;">2</span>
+        </div>
+        <div class="actions">
+          <button class="btn-status" data-tooltip="Змінити статус товару">Не куплено</button>
+        </div>
+      </div>
+
+      <div class="item-row">
+        <div class="item-name">Печиво</div>
+        <div class="controls">
+          <button class="btn-circle btn-minus" data-tooltip="Зменшити кількість">-</button>
+          <span class="qty">2</span>
+          <button class="btn-circle btn-plus" data-tooltip="Збільшити кількість">+</button>
+        </div>
+        <div class="actions">
+          <button class="btn-status" data-tooltip="Змінити статус товару">Куплено</button>
+          <button class="btn-delete" data-tooltip="Видалити товар з кошика">×</button>
+        </div>
+      </div>
+
+      <div class="item-row">
+        <div class="item-name">
+          <input type="text" value="Сир">
+        </div>
+        <div class="controls">
+          <button class="btn-circle btn-minus" data-tooltip="Зменшити кількість">-</button>
+          <span class="qty">1</span>
+          <button class="btn-circle btn-plus" data-tooltip="Збільшити кількість">+</button>
+        </div>
+        <div class="actions">
+          <button class="btn-status" data-tooltip="Змінити статус товару">Куплено</button>
+          <button class="btn-delete" data-tooltip="Видалити товар з кошика">×</button>
+        </div>
+      </div>
+    </div>
+    </div>
+<div class="right-panel">
+    
+    <div class="summary-box">
+      <h2>Залишилося</h2>
+      <div class="badge-container">
+        <div class="badge">
+          <span>Печиво</span>
+          <span class="badge-qty">2</span>
+        </div>
+        <div class="badge">
+          <span>Сир</span>
+          <span class="badge-qty">1</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <h2>Куплено</h2>
+      <div class="badge-container">
+        <div class="badge">
+          <span class="bought-text">Помідори</span>
+          <span class="badge-qty">2</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="buy-list-badge">
+    <div class="buy-list-header">Buy List</div>
+    <div class="buy-list-author">Created by: Volodymyr Antosiuk</div> </div>
+</body>
+</html>

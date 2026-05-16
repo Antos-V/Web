@@ -1,0 +1,358 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  body {
+    background-color: #d9d9d9;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .app-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+  }
+
+  /* Ліва панель */
+  .left-panel {
+    flex: 2;
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px;
+  }
+
+  /* Форма додавання товару */
+  .add-item-row {
+    display: flex;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+  }
+
+  .add-item-row input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 16px;
+    outline: none;
+    color: #555;
+  }
+
+  .add-item-row input::placeholder {
+    color: #999;
+  }
+
+  .btn-add {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .btn-add:hover {
+    background-color: #2980b9;
+  }
+
+  .item-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .item-row:last-child {
+    border-bottom: none;
+  }
+
+  .item-name {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .item-name.bought {
+    text-decoration: line-through;
+    color: #555;
+  }
+
+  .item-name input {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #3498db;
+    border-radius: 4px;
+    width: 150px;
+    outline: none;
+  }
+
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 130px;
+    justify-content: center;
+  }
+
+  .btn-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 3px;
+  }
+
+  .btn-minus {
+    background-color: #e74c3c;
+  }
+
+  .btn-minus.disabled {
+    background-color: #f19a90;
+    cursor: default;
+  }
+
+  .btn-plus {
+    background-color: #2ecc71;
+  }
+
+  .qty {
+    background: #e6e6e6;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    min-width: 35px;
+    text-align: center;
+  }
+
+  .actions {
+    display: flex;
+    gap: 10px;
+    width: 160px;
+    justify-content: flex-end;
+  }
+
+  .btn-status {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    color: #555;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    width: 100px;
+  }
+
+  .btn-delete {
+    background: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .right-panel {
+    flex: 1;
+    background: #ffffff; 
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+  }
+
+  .summary-box {
+    border-bottom: 1px solid #f0f0f0; 
+  }
+
+  .summary-box:last-child {
+    border-bottom: none;
+  }
+
+  .summary-box h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #222;
+    padding: 20px;
+    border-bottom: 1px solid #f0f0f0; 
+  }
+
+  .badge-container {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .badge {
+    background: #e6e6e6;
+    padding: 6px 8px 6px 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+  }
+
+  .badge .bought-text {
+    text-decoration: line-through;
+    font-weight: normal;
+    color: #666;
+  }
+
+  .badge-qty {
+    background: #e67e22;
+    color: white;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+  }
+
+
+.buy-list-badge {
+  position: fixed;
+  bottom: 0;
+  left: 30px;
+  z-index: 1000;
+  
+  width: 180px; 
+  border-radius: 15px 15px 0 0;
+  overflow: hidden; 
+  
+  transform: translateY(34px);
+  
+  transition: transform 0.3s ease-out, background-color 0.3s ease;
+  
+  background-color: #9400D3; 
+  color: #ffffff;            
+  
+  text-align: center;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.buy-list-header {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 15px 0; 
+}
+
+.buy-list-author {
+  font-size: 14px;
+  font-weight: normal;
+  padding: 10px 0; 
+}
+
+.buy-list-badge:hover {
+  transform: translateY(0);
+  background-color: #4B0082;
+}
+@media print {
+  .buy-list-badge {
+    background-color: #ffffff;
+    
+    border: 3px solid #9400D3;
+    color: #9400D3; 
+    
+    box-shadow: none;
+    transform: translateY(0);
+  }
+
+  .buy-list-header {
+    font-size: 0; 
+  }
+
+  .buy-list-header::after {
+    content: "Володимир Антосюк"; 
+    font-size: 22px;
+  }
+
+  .buy-list-author {
+    display: none;
+  }
+}
+@media screen and (max-width: 650px) {
+  
+  .app-container {
+    flex-direction: column; 
+    
+    min-width: auto; 
+  }
+
+  body {
+    padding: 15px; 
+  }
+}
+button[data-tooltip] {
+  position: relative; 
+}
+
+button[data-tooltip]::after {
+  content: attr(data-tooltip); 
+  position: absolute;
+  bottom: 130%;                
+  left: 50%;
+
+  transform: translateX(-50%) translateY(10px) scale(0.5);
+  
+  transform-origin: bottom center; 
+  
+  background-color: #9400D3;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 8px;        
+  font-size: 13px;
+  font-weight: normal;
+  white-space: nowrap;       
+  
+  opacity: 0;
+  visibility: hidden;
+  
+  transition: opacity 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              visibility 0.3s;
+              
+  pointer-events: none;        
+  z-index: 1100;              
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button[data-tooltip]:hover::after {
+  opacity: 1;
+  visibility: visible;
+  
+  transform: translateX(-50%) translateY(0) scale(1);
+}
